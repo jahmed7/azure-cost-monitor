@@ -1,0 +1,12 @@
+# Azure Cost Anomaly Detector Dependencies
+
+# Azure SDK
+azure-identity>=1.15.0
+azure-mgmt-costmanagement>=4.0.1
+
+# Azure Functions (only needed for Function App deployment)
+azure-functions>=1.17.0
+
+# Development/Testing
+python-dotenv>=1.0.0
+pytest>=7.4.0
